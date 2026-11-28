@@ -4,6 +4,8 @@ A booking, calendar and operations platform built specifically for car-care serv
 
 > **This is a showcase repository.** It describes the product, its architecture and my role in it. The application source code is private and is intentionally not published here.
 
+> The full source code is maintained in a private repository and is available for technical review upon request.
+
 | | |
 | --- | --- |
 | **Status** | In active development (MVP). Started August 2026; 100+ commits, 15 database migrations |
@@ -108,10 +110,10 @@ A customer is a booking party, not a user role, and a provider is a business, no
 - **Explicit booking lifecycle.** `confirmed → completed | cancelled`, with documented transitions, side effects and reasons for each rule.
 - **Idempotent public API.** Booking creation accepts idempotency keys; public booking IDs are separate from internal ones; API keys are stored only as SHA-256 hashes.
 - **Two booking modes.** Timed slots and daily capacity are handled by the same flow, selected per service option.
-- **Security by default.** Secret keys never reach the browser, tokens are hashed, and a dated security audit is part of the project documentation.
+- **Security by default.** Secret keys never reach the browser, tokens are hashed, and a dated security audit is kept in the project documentation (the audit findings are not published here).
 - **Finnish context.** Finnish public holidays in availability, Business ID (Y-tunnus) required for providers, country fixed to `FI` in the MVP.
 - **SEO as a feature.** Dynamic sitemap, canonical URLs, JSON-LD and generated landing pages.
-- **Tests.** Node-based tests for API request validation, public IDs, booking-management validation, errors and email.
+- **Tests.** 6 Node test files (API request validation, public IDs, initial booking selection, booking-management validation, errors and email). No end-to-end or database tests, so the RLS policies and RPC functions are not covered by automated tests.
 
 ## Current state and roadmap
 
@@ -133,6 +135,10 @@ My contribution:
 - **Architecture decisions:** Supabase with RLS and RPC functions instead of a separate backend, the audit-event design, API design and security principles.
 - **Working method:** written agent instructions (`AGENTS.md`), one milestone at a time, explicit approval before any undefined product or architecture decision, mandatory type checks, tests and production builds before a milestone counts as done.
 - **Review and operations:** reviewing the agents' work, running database migrations, keeping a security audit in the project documentation, and prioritising the backlog.
+
+## Relevance to agentic AI work
+
+This project contains no LLM features. It is included as evidence of end-to-end product delivery: data modelling, security (RLS, hashed tokens and keys), an idempotent public API with OpenAPI, and AI-assisted development under written specifications. The agentic work is in [security-questionnaire-agent-showcase](https://github.com/Hiirihii/security-questionnaire-agent-showcase).
 
 ## Contact
 
