@@ -8,8 +8,9 @@ A booking, calendar and operations platform built specifically for car-care serv
 
 | | |
 | --- | --- |
-| **Status** | In active development (MVP). Started August 2026; 100+ commits, 15 database migrations |
+| **Status** | Functional prototype / MVP in active development; not verified here as a production service. Started August 2026; 100+ commits, 15 database migrations |
 | **Domain** | Car-care services: washing, detailing, tyre and maintenance providers |
+| **Type** | Product with a database-centred architecture; no LLM features |
 | **Stack** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase (PostgreSQL, Auth, Storage, RLS), Vercel |
 | **My role** | Product owner and designer; directed AI-assisted implementation (see [How this was built](#how-this-was-built)) |
 
@@ -135,10 +136,6 @@ My contribution:
 - **Architecture decisions:** Supabase with RLS and RPC functions instead of a separate backend, the audit-event design, API design and security principles.
 - **Working method:** written agent instructions (`AGENTS.md`), one milestone at a time, explicit approval before any undefined product or architecture decision, mandatory type checks, tests and production builds before a milestone counts as done.
 - **Review and operations:** reviewing the agents' work, running database migrations, keeping a security audit in the project documentation, and prioritising the backlog.
-
-## Relevance to agentic AI work
-
-This project contains no LLM features. It is included as evidence of end-to-end product delivery: data modelling, security (RLS, hashed tokens and keys), an idempotent public API with OpenAPI, and AI-assisted development under written specifications. The agentic work is in [security-questionnaire-agent-showcase](https://github.com/Hiirihii/security-questionnaire-agent-showcase).
 
 ## Contact
 
