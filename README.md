@@ -8,7 +8,8 @@ A booking, calendar and operations platform built specifically for car-care serv
 
 | | |
 | --- | --- |
-| **Status** | Functional prototype / MVP in active development; not verified here as a production service. Started August 2026; 100+ commits, 15 database migrations |
+| **Status** | **Deployed** MVP in active development: https://app.peseva.fi (reachable, served from Vercel, provider login and public pages respond; verified 2026-11-28). Started August 2026; 100+ commits, 15 database migrations |
+| **Adoption** | Not claimed. This repository does not state customer, booking or usage numbers; deployment does not imply commercial adoption |
 | **Domain** | Car-care services: washing, detailing, tyre and maintenance providers |
 | **Type** | Product with a database-centred architecture; no LLM features |
 | **Stack** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase (PostgreSQL, Auth, Storage, RLS), Vercel |
